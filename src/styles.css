@@ -24,6 +24,7 @@
 
 html {
 	scroll-behavior: smooth;
+  color:#2e2e2e;
 }
 
 .skill {
@@ -34,10 +35,16 @@ html {
   margin: 0 0.5rem 0.5rem 0;
   font-size: 13px;
   font-weight: 500;
+  color: #000;
 }
 
 h2 {
   font-size: 16px;
+  color: #000000 !important;
+}
+
+h1,h2,h3,h4,h5,h6{
+  color: #3e3e3e
 }
 
 .Experiences h4 + span.font-semibold {
