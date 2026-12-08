@@ -1715,7 +1715,7 @@ html[lang="fa"] .skill-cloud span {
 /* CV2 detail layout, using the earlier sidebar-and-main resume template. */
 
 html[lang="fa"] .portrait-frame img {
-  transformY: rotate(180deg);
+  transformY: rotate(90deg);
 }
 
 .hero-summary .about-section {
