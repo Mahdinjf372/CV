@@ -1172,7 +1172,7 @@ html[lang="fa"] .skill-cloud span {
 }
 
 /* CV2 detail layout, using the earlier sidebar-and-main resume template. */
-html[lang="en"] .portrait-frame img {
+html[lang="fa"] .portrait-frame img {
   transformY: rotate(180deg);
 }
 
