@@ -1572,3 +1572,95 @@ html[lang="fa"] .sidebar .skills-section .skill-category h3 {
     border-top: 1px dashed #dce5e8;
   }
 }
+
+/* Education and language details continue the bilingual sidebar. */
+.sidebar .education-list {
+  display: grid;
+  gap: 13px;
+}
+
+.sidebar .education-item h3 {
+  margin: 0 0 4px;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 740;
+  line-height: 1.65;
+}
+
+.sidebar .education-degree,
+.sidebar .education-status {
+  margin: 0;
+  color: #c7d2df;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.sidebar .education-status {
+  margin-top: 2px;
+  color: #9fb1c4;
+  font-size: 9.5px;
+}
+
+.sidebar .education-status em {
+  font-style: italic;
+}
+
+.sidebar .language-list {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar .language-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  color: #c7d2df;
+  font-size: 10.5px;
+  line-height: 1.7;
+}
+
+.sidebar .language-list strong {
+  color: #fff;
+  font-weight: 740;
+}
+
+html[lang="fa"] .sidebar .education-degree,
+html[lang="fa"] .sidebar .education-status,
+html[lang="fa"] .sidebar .language-list li {
+  line-height: 1.95;
+}
+
+html[lang="fa"] .sidebar .education-status em {
+  font-style: normal;
+}
+
+@media print {
+  .sidebar .education-section,
+  .sidebar .languages-section,
+  .sidebar .education-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sidebar .education-item h3 {
+    font-size: 7.5px;
+    line-height: 1.45;
+  }
+
+  .sidebar .education-degree,
+  .sidebar .education-status,
+  .sidebar .language-list li {
+    font-size: 7px;
+    line-height: 1.45;
+  }
+
+  html[lang="fa"] .sidebar .education-degree,
+  html[lang="fa"] .sidebar .education-status,
+  html[lang="fa"] .sidebar .language-list li {
+    line-height: 1.6;
+  }
+}
