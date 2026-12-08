@@ -8,6 +8,7 @@ Curriculum vitae / Backend engineering
 
 Backend developer · .NET specialist
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile%20link-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/MehdiNajafi-dev)
 [![Email](https://img.shields.io/badge/Email-mahdinjf372%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mahdinjf372@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Mahdinjf372-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mahdinjf372)
 
@@ -336,6 +337,6 @@ _Completed 2 years of coursework (withdrew in the 5th semester)_
 
 - Email: [mahdinjf372@gmail.com](mailto:mahdinjf372@gmail.com)
 - Phone: [+98 912 842 4345](tel:+989128424345)
-- LinkedIn: [Profile link]
+- LinkedIn: [linkedin.com/in/MehdiNajafi-dev](https://linkedin.com/in/MehdiNajafi-dev)
 - GitHub: [Mahdinjf372](https://github.com/Mahdinjf372)
 - Location: Tehran
