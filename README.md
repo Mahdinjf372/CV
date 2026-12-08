@@ -1,10 +1,19 @@
+<div align="center">
+
+# Mehdi Najafi
+
+### Backend Developer | .NET Specialist
+
 Curriculum vitae / Backend engineering
 
 Backend developer · .NET specialist
 
-# Mehdi Najafi
+[![Email](https://img.shields.io/badge/Email-mahdinjf372%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mahdinjf372@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mahdinjf372-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mahdinjf372)
 
-Backend Developer | .NET Specialist
+</div>
+
+---
 
 ## About me
 
@@ -16,13 +25,7 @@ A significant part of my experience comes from solving technical problems in rea
 
 In addition to organizational work, I have also developed several independent projects from analysis and design through implementation. These experiences have made me pay attention not only to programming, but also to software structure, choosing suitable solutions, and understanding a product’s actual needs.
 
-## Contact
-
-- Email: [mahdinjf372@gmail.com](mailto:mahdinjf372@gmail.com)
-- Phone: [+98 912 842 4345](tel:+989128424345)
-- LinkedIn: [Profile link]
-- GitHub: [GitHub link]
-- Location: Tehran
+---
 
 ## Technical skills
 
@@ -74,24 +77,7 @@ In addition to organizational work, I have also developed several independent pr
 - Onion Architecture
 - Polly, Eureka, Steeltoe, Ocelot
 
-## Education
-
-### Islamic Azad University, Shahr-e Qods Branch
-
-Bachelor's Degree in Computer Engineering
-
-_Currently studying_
-
-### University of Zanjan
-
-Bachelor's Studies in Surveying Engineering
-
-_Completed 2 years of coursework (withdrew in the 5th semester)_
-
-## Languages
-
-- **Persian** — Native
-- **English** — Intermediate
+---
 
 ## Professional experience
 
@@ -120,7 +106,8 @@ Designing and developing an on-demand PDF report-card generation and delivery se
 
 To retrieve information from independent systems such as SIDA and Civil Registration, without creating additional processing load on them, different APIs, multiple message queues and dedicated PDF generation services were used. The generated files were also stored in Object Storage.
 
-**Full description:**
+<details>
+<summary>Full description:</summary>
 
 One of the important projects was designing and developing a service to deliver PDF report cards for about 14 million students in the country. The service had to make report cards available for viewing and download through different platforms, such as the Bale messenger, the unified electronic services portal (my.medu.ir), and the SIDA system.
 
@@ -128,17 +115,22 @@ Report cards had to be generated on demand in response to user requests. At the 
 
 To manage these conditions, I divided the processing architecture into several independent parts. Different APIs, Load Balancing, multiple Message Queues, and dedicated PDF Generation engines were used. The generated files were also stored in Object Storage and made available to users from there. This structure made it possible to manage requests more effectively, separate the information-retrieval and file-generation stages, and control processing pressure on dependent systems.
 
+</details>
+
 #### 2. Managing processing load and reporting in the Parents and Teachers Association election system
 
 **Summary:**
 
 To manage high request loads and extensive reporting across schools, districts, provinces, and headquarters, I used SQL Server Transactional Replication and a Replica Database to run reports outside the primary database. Asynchronous processing was also separated from the user request cycle with Background Jobs.
 
-**Full description:**
+<details>
+<summary>Full description:</summary>
 
 In this system, the volume of requests increased sharply at specific times of day. At the same time, continuous reporting at the school, district, provincial, and headquarters levels put significant pressure on the system, especially the primary database.
 
 To solve this problem, I used SQL Server Transactional Replication to provide a Replica Database for running reports. As a result, heavy reports ran on the Replica instead of the primary database. Background Jobs were also used to separate processes that did not need to run directly within a user request from the main request path.
+
+</details>
 
 #### 3. Analyzing and developing legacy systems without a clear structure
 
@@ -146,11 +138,14 @@ To solve this problem, I used SQL Server Transactional Replication to provide a 
 
 In systems with complex Business Logic and insufficient documentation, I first elicited the Business Workflow through discussions with experts. I then reviewed the code and process execution paths to gain a more accurate understanding of the system’s structure and actual behavior, so new features could be developed without disrupting existing functionality.
 
-**Full description:**
+<details>
+<summary>Full description:</summary>
 
 In some of the systems I worked on, both the code structure and Business Logic were highly complex, and there was no reliable documentation for understanding the processes.
 
 To understand these systems, I first formed an initial picture of the Business Workflow and how the work was done through meetings and discussions with business experts. I then traced process execution paths and the connections between system components by reviewing the existing code. Finally, I compared these two perspectives to gain a more accurate understanding of the system’s actual behavior and develop new features without disrupting earlier processes.
+
+</details>
 
 #### 4. Developing a Secure Environment for National Examination Question Distribution
 
@@ -158,13 +153,16 @@ To understand these systems, I first formed an initial picture of the Business W
 
 Implementing a Secure and Isolated Environment for storing and distributing final examination questions, including File Encryption, Access Control, and control of Network Communications at the operating-system level. Compatibility with different and older Windows versions was also a key development consideration.
 
-**Full description:**
+<details>
+<summary>Full description:</summary>
 
 In developing the Windows software for designing and distributing the country’s final examination questions, one of the main challenges was creating a Secure and Isolated Environment for storing and working with sensitive examination information.
 
 In this software, all files were encrypted and Access Control was implemented to restrict access to information. In addition, Network Communications were controlled at the operating-system and computer levels so that the software’s runtime environment was restricted in terms of access and information exchange.
 
 Another technical consideration for this project was compatibility with older systems and different Windows versions. Therefore, in implementing different parts of the software, I had to use capabilities and methods that did not depend heavily on features from newer operating-system versions and would also run correctly in older environments.
+
+</details>
 
 ### Lahzeakhar Company | Full Stack Developer
 
@@ -231,6 +229,8 @@ Took over the development of an online accommodation-rental platform after the p
 - Analyzed and resolved ambiguity in code left by the previous development team.
 - Developed and maintained the product without being able to rely on the previous team’s technical knowledge or documentation.
 - Enabled continued product development while preserving the existing infrastructure and technologies.
+
+---
 
 ## Independent and selected projects
 
@@ -308,3 +308,34 @@ Designed and developed a single-page corporate website for a company building so
 
 - Designed and implemented the user interface and product-introduction pages.
 - Developed the Backend according to the project’s requirements.
+
+---
+
+## Education
+
+### Islamic Azad University, Shahr-e Qods Branch
+
+Bachelor's Degree in Computer Engineering
+
+_Currently studying_
+
+### University of Zanjan
+
+Bachelor's Studies in Surveying Engineering
+
+_Completed 2 years of coursework (withdrew in the 5th semester)_
+
+## Languages
+
+- **Persian** — Native
+- **English** — Intermediate
+
+---
+
+## Contact
+
+- Email: [mahdinjf372@gmail.com](mailto:mahdinjf372@gmail.com)
+- Phone: [+98 912 842 4345](tel:+989128424345)
+- LinkedIn: [Profile link]
+- GitHub: [Mahdinjf372](https://github.com/Mahdinjf372)
+- Location: Tehran
