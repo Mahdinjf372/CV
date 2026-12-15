@@ -1853,12 +1853,14 @@ html[lang="fa"] .sidebar .education-status em {
     line-height: 1.4;
   }
 
-  body.short-resume-print .experience-card .content-label,
+  /* body.short-resume-print .experience-card .content-label,
   body.short-resume-print .experience-card .content-list,
   body.short-resume-print .project-card .content-label,
   body.short-resume-print .project-card .content-list,
   body.short-resume-print .experience-card:not(:first-child) .content-paragraph,
-  body.short-resume-print .projects-section .content-paragraph {
+  body.short-resume-print .projects-section .content-paragraph */
+
+  body.short-resume-print .remove-on-short {
     display: none !important;
   }
 
