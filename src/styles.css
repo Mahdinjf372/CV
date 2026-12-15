@@ -1664,3 +1664,284 @@ html[lang="fa"] .sidebar .education-status em {
     line-height: 1.6;
   }
 }
+
+.print-button-short {
+  border-color: #cde7df;
+  background: #eef8f5;
+  color: #167f73;
+}
+
+.print-button-short:hover {
+  border-color: #94cfc4;
+  color: #116b61;
+}
+
+@media (max-width: 700px) {
+  .hero-toolbar,
+  .page-actions {
+    flex-wrap: wrap;
+  }
+}
+
+.case-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.case-tab-pdf-link {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .page-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .page-actions .print-button {
+    flex: 1 1 140px;
+  }
+}
+
+@media print {
+  body.short-resume-print .resume-shell {
+    grid-template-columns: 24% minmax(0, 1fr);
+  }
+
+  body.short-resume-print .hero {
+    padding: 11px 14px 10px;
+  }
+
+  body.short-resume-print .hero-copy {
+    padding-top: 3px;
+  }
+
+  body.short-resume-print .hero h1 {
+    font-size: 24px;
+  }
+
+  body.short-resume-print .hero-kicker {
+    margin-bottom: 2px;
+    font-size: 8px;
+  }
+
+  body.short-resume-print .hero-role {
+    margin-top: 4px;
+    font-size: 11px;
+  }
+
+  body.short-resume-print .hero-summary {
+    margin-top: 5px;
+    font-size: 7.5px;
+    line-height: 1.4;
+  }
+
+  body.short-resume-print .hero-summary .about-copy p:not(:first-child) {
+    display: none !important;
+  }
+
+  body.short-resume-print .sidebar {
+    padding: 12px 10px;
+  }
+
+  body.short-resume-print .portrait-frame {
+    width: 76px;
+    margin-bottom: 9px;
+  }
+
+  body.short-resume-print .side-section {
+    margin-top: 8px;
+    padding-top: 7px;
+  }
+
+  body.short-resume-print .contact-section {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  body.short-resume-print .side-section h2 {
+    margin-bottom: 5px;
+    font-size: 8px;
+  }
+
+  body.short-resume-print
+    .sidebar
+    .skills-section
+    .skill-category:nth-of-type(n + 4) {
+    display: none !important;
+  }
+
+  body.short-resume-print .sidebar .skills-section .skill-category {
+    margin-top: 6px;
+  }
+
+  body.short-resume-print .sidebar .skills-section .skill-category h3 {
+    margin-bottom: 2px;
+    font-size: 6.5px;
+  }
+
+  body.short-resume-print .sidebar .skills-section .content-list {
+    font-size: 6px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .sidebar .education-item h3 {
+    font-size: 7px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .sidebar .education-degree,
+  body.short-resume-print .sidebar .education-status,
+  body.short-resume-print .sidebar .language-list li,
+  body.short-resume-print .sidebar .contact-list li {
+    font-size: 6.5px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .sidebar .education-list {
+    gap: 6px;
+  }
+
+  body.short-resume-print .main-content {
+    padding: 9px 12px 12px;
+  }
+
+  body.short-resume-print .resume-section + .resume-section {
+    margin-top: 10px;
+    padding-top: 8px;
+  }
+
+  body.short-resume-print .section-heading {
+    margin-bottom: 5px;
+  }
+
+  body.short-resume-print .section-heading h2 {
+    font-size: 12px;
+  }
+
+  body.short-resume-print .experience-list {
+    gap: 4px;
+  }
+
+  body.short-resume-print .experience-card,
+  body.short-resume-print .project-card {
+    padding: 6px 7px;
+    border-radius: 5px;
+  }
+
+  body.short-resume-print .experience-card.source-entry,
+  body.short-resume-print .project-card.source-entry {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  body.short-resume-print .entry-title {
+    font-size: 9px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .entry-meta {
+    margin: 2px 0 4px;
+    font-size: 6.5px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .content-paragraph {
+    font-size: 7px;
+    line-height: 1.4;
+  }
+
+  body.short-resume-print .experience-card .content-label,
+  body.short-resume-print .experience-card .content-list,
+  body.short-resume-print .project-card .content-label,
+  body.short-resume-print .project-card .content-list,
+  body.short-resume-print .experience-card:not(:first-child) .content-paragraph,
+  body.short-resume-print .projects-section .content-paragraph {
+    display: none !important;
+  }
+
+  body.short-resume-print .projects-section .project-card {
+    margin-bottom: 4px;
+    padding: 4px 6px;
+  }
+
+  body.short-resume-print .case-study {
+    margin-top: 5px;
+    padding: 5px 6px;
+    border-radius: 5px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body.short-resume-print .case-title {
+    margin-bottom: 3px;
+    font-size: 8px;
+    line-height: 1.4;
+  }
+
+  body.short-resume-print .case-tablist,
+  body.short-resume-print .case-tablist[hidden] {
+    display: flex !important;
+    width: max-content;
+    margin: 3px 0 4px;
+    padding: 2px;
+    gap: 2px;
+    border-radius: 5px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.short-resume-print .case-tab {
+    padding: 2px 6px;
+    font-size: 6.5px;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.short-resume-print .case-tab[data-tab="details"] {
+    display: none !important;
+  }
+
+  body.short-resume-print .case-tab[data-tab="summary"] {
+    border: 1px solid #d7eae5;
+    background: #fff;
+    color: #167f73;
+    box-shadow: none;
+    font-weight: 750;
+  }
+
+  body.short-resume-print .case-tab-pdf-link {
+    display: inline-flex !important;
+    border: 1px solid #e0e9eb;
+    background: #f4f8f9;
+    color: #526273;
+  }
+
+  body.short-resume-print .case-tabs .case-panel[data-panel="summary"],
+  body.short-resume-print .case-tabs .case-panel[data-panel="summary"][hidden] {
+    display: block !important;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  body.short-resume-print
+    .case-tabs
+    .case-panel[data-panel="summary"]
+    .case-panel-fallback-label {
+    display: none !important;
+  }
+
+  body.short-resume-print .case-tabs .case-panel[data-panel="details"],
+  body.short-resume-print .case-tabs .case-panel[data-panel="details"][hidden] {
+    display: none !important;
+  }
+
+  body.short-resume-print .resume-section + .resume-section {
+    margin-top: 8px;
+    padding-top: 6px;
+  }
+}

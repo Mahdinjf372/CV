@@ -35,7 +35,9 @@ jobs:
         run: npm ci
 
       - name: Build Tailwind CSS
-        run: npx tailwindcss -i ./src/styles.css -o ./dist/tailwindOutput.css
+        run: |
+          npx tailwindcss -i ./src/styles.css -o ./dist/tailwindOutput.css
+          npx tailwindcss -i ./src/styles.css -o ./dist/tailwindOutput.min.css --minify
 
       - name: Prepare publish folder
         run: |
