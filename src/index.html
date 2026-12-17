@@ -376,368 +376,92 @@
                   </p>
 
                   <section class="case-study">
-                    <h4 class="case-title">
-                      1. Designing infrastructure to generate and deliver
-                      student report cards at national scale
-                    </h4>
+                    <h4 class="case-title">1. Developing and Enhancing Key Components of the Student Integrated System (SIDA)</h4>
                     <div class="case-tabs" data-case-tabs>
-                      <div
-                        class="case-tablist"
-                        data-tablist
-                        hidden
-                        aria-label="Case study details"
-                      >
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="summary"
-                          id="en-case-1-summary-tab"
-                        >
-                          Summary
-                        </button>
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="details"
-                          id="en-case-1-details-tab"
-                        >
-                          Full Description
-                        </button>
-                        <a
-                          class="case-tab case-tab-pdf-link"
-                          data-case-details-link
-                          href="https://mahdinajafi.net/en#en-case-1-details-panel"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Full Description
-                        </a>
+                      <div class="case-tablist" data-tablist hidden aria-label="Case study details">
+                        <button class="case-tab" type="button" data-tab="summary" id="en-case-1-summary-tab">Summary</button>
+                        <button class="case-tab" type="button" data-tab="details" id="en-case-1-details-tab">Full Description</button>
+                        <a class="case-tab case-tab-pdf-link" data-case-details-link href="https://mahdinajafi.net/en#en-case-1-details-panel" target="_blank" rel="noopener noreferrer">Full Description</a>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="summary"
-                        id="en-case-1-summary-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Summary:
-                        </p>
-                        <p class="content-paragraph">
-                          Designing and developing an on-demand PDF report-card
-                          generation and delivery service for about 14 million
-                          students through Bale, my.medu.ir, and SIDA.
-                        </p>
-                        <p class="content-paragraph">
-                          To retrieve information from independent systems such
-                          as SIDA and Civil Registration, without creating
-                          additional processing load on them, different APIs,
-                          multiple message queues and dedicated PDF generation
-                          services were used. The generated files were also
-                          stored in Object Storage.
-                        </p>
+                      <div class="case-panel" data-panel="summary" id="en-case-1-summary-panel">
+                        <p class="case-label case-panel-fallback-label">Summary:</p>
+                        <p class="content-paragraph">Enhancing key components of SIDA, one of the country’s broadest software systems in terms of business-process diversity and complexity. This included strengthening Authorization and access control, designing and developing a Backoffice for managing school majors and permissions, rewriting the schools’ statistical register, and optimizing performance across multi-terabyte databases and tables containing hundreds of millions of records.</p>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="details"
-                        id="en-case-1-details-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Full Description:
-                        </p>
-                        <p class="content-paragraph">
-                          One of the important projects was designing and
-                          developing a service to deliver PDF report cards for
-                          about 14 million students in the country. The service
-                          had to make report cards available for viewing and
-                          download through different platforms, such as the Bale
-                          messenger, the unified electronic services portal
-                          (my.medu.ir), and the SIDA system.
-                        </p>
-                        <p class="content-paragraph">
-                          Report cards had to be generated on demand in response
-                          to user requests. At the same time, the information
-                          required for each report card had to be retrieved from
-                          several independent systems, including SIDA, Civil
-                          Registration, and my.medu.ir. The main challenge was
-                          that these systems already had high processing loads,
-                          and sending numerous requests for information could
-                          put additional pressure on their services and
-                          databases.
-                        </p>
-                        <p class="content-paragraph">
-                          To manage these conditions, I divided the processing
-                          architecture into several independent parts. Different
-                          APIs, Load Balancing, multiple Message Queues, and
-                          dedicated PDF Generation engines were used. The
-                          generated files were also stored in Object Storage and
-                          made available to users from there. This structure
-                          made it possible to manage requests more effectively,
-                          separate the information-retrieval and file-generation
-                          stages, and control processing pressure on dependent
-                          systems.
-                        </p>
+                      <div class="case-panel" data-panel="details" id="en-case-1-details-panel">
+                        <p class="case-label case-panel-fallback-label">Full Description:</p>
+                        <p class="content-paragraph">The Student Integrated System (SIDA) covers a wide range of educational and administrative processes across schools nationwide. Its breadth of business processes and the complexity of interactions between its components create significant technical challenges.</p><p class="content-paragraph">My work on this system included developing and strengthening the Authorization and access-control mechanisms. I also designed and developed a Backoffice for managing school majors, allowing the Ministry’s central headquarters to centrally manage majors, permissions, and restrictions applicable to schools.</p><p class="content-paragraph">In addition, I designed and developed the section for managing schools’ major-related permissions and contributed to rewriting and developing the schools’ statistical register. This register provides a comprehensive overview of a school throughout the academic year, including detailed student and school information. Once reviewed and finalized, it is sealed by the school.</p><p class="content-paragraph">One of the main technical considerations was working with databases totaling approximately 4 TB and tables containing more than 800 million records. At this scale, query optimization, data-volume management, and performance are critical considerations throughout development.</p>
                       </div>
                     </div>
                   </section>
-
                   <section class="case-study">
-                    <h4 class="case-title">
-                      2. Managing processing load and reporting in the Parents
-                      and Teachers Association election system
-                    </h4>
+                    <h4 class="case-title">2. Designing Infrastructure to Generate and Deliver Student Report Cards at National Scale</h4>
                     <div class="case-tabs" data-case-tabs>
-                      <div
-                        class="case-tablist"
-                        data-tablist
-                        hidden
-                        aria-label="Case study details"
-                      >
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="summary"
-                          id="en-case-2-summary-tab"
-                        >
-                          Summary
-                        </button>
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="details"
-                          id="en-case-2-details-tab"
-                        >
-                          Full Description
-                        </button>
-                        <a
-                          class="case-tab case-tab-pdf-link"
-                          data-case-details-link
-                          href="https://mahdinajafi.net/en#en-case-2-details-panel"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Full Description
-                        </a>
+                      <div class="case-tablist" data-tablist hidden aria-label="Case study details">
+                        <button class="case-tab" type="button" data-tab="summary" id="en-case-2-summary-tab">Summary</button>
+                        <button class="case-tab" type="button" data-tab="details" id="en-case-2-details-tab">Full Description</button>
+                        <a class="case-tab case-tab-pdf-link" data-case-details-link href="https://mahdinajafi.net/en#en-case-2-details-panel" target="_blank" rel="noopener noreferrer">Full Description</a>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="summary"
-                        id="en-case-2-summary-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Summary:
-                        </p>
-                        <p class="content-paragraph">
-                          To manage high request loads and extensive reporting
-                          across schools, districts, provinces, and
-                          headquarters, I used SQL Server Transactional
-                          Replication and a Replica Database to run reports
-                          outside the primary database. Asynchronous processing
-                          was also separated from the user request cycle with
-                          Background Jobs.
-                        </p>
+                      <div class="case-panel" data-panel="summary" id="en-case-2-summary-panel">
+                        <p class="case-label case-panel-fallback-label">Summary:</p>
+                        <p class="content-paragraph">Designed and developed an on-demand PDF report-card service for approximately 14 million students through the Bale app, my.medu.ir, and SIDA. To retrieve data from independent systems such as SIDA and Civil Registration without adding processing load to them, the solution used multiple APIs, Load Balancing, Message Queues, and dedicated PDF Generation engines. Generated files were stored in Object Storage.</p>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="details"
-                        id="en-case-2-details-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Full Description:
-                        </p>
-                        <p class="content-paragraph">
-                          In this system, the volume of requests increased
-                          sharply at specific times of day. At the same time,
-                          continuous reporting at the school, district,
-                          provincial, and headquarters levels put significant
-                          pressure on the system, especially the primary
-                          database.
-                        </p>
-                        <p class="content-paragraph">
-                          To solve this problem, I used SQL Server Transactional
-                          Replication to provide a Replica Database for running
-                          reports. As a result, heavy reports ran on the Replica
-                          instead of the primary database. Background Jobs were
-                          also used to separate processes that did not need to
-                          run directly within a user request from the main
-                          request path.
-                        </p>
+                      <div class="case-panel" data-panel="details" id="en-case-2-details-panel">
+                        <p class="case-label case-panel-fallback-label">Full Description:</p>
+                        <p class="content-paragraph">One of the major projects involved designing and developing a service to provide PDF report cards for approximately 14 million students nationwide. The service enabled users to view and download report cards through platforms including the Bale messenger, the unified electronic services portal (my.medu.ir), and SIDA.</p><p class="content-paragraph">Report cards had to be generated in real time in response to user requests. The information required for each report had to be retrieved from several independent systems, including SIDA, Civil Registration, and my.medu.ir. The main challenge was that these systems already handled substantial processing loads, and numerous data requests could put additional pressure on their services and databases.</p><p class="content-paragraph">To address this, I divided the processing architecture into several independent parts. The solution used multiple APIs, Load Balancing, Message Queues, and dedicated PDF Generation engines. Generated files were stored in Object Storage and served to users from there. This structure improved request management, separated data retrieval from file generation, and helped control processing pressure on dependent systems.</p>
                       </div>
                     </div>
                   </section>
-
                   <section class="case-study">
-                    <h4 class="case-title">
-                      3. Analyzing and developing legacy systems without a clear
-                      structure
-                    </h4>
+                    <h4 class="case-title">3. Managing Processing Load and Reporting in the Parent-Teacher Association Election System</h4>
                     <div class="case-tabs" data-case-tabs>
-                      <div
-                        class="case-tablist"
-                        data-tablist
-                        hidden
-                        aria-label="Case study details"
-                      >
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="summary"
-                          id="en-case-3-summary-tab"
-                        >
-                          Summary
-                        </button>
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="details"
-                          id="en-case-3-details-tab"
-                        >
-                          Full Description
-                        </button>
-                        <a
-                          class="case-tab case-tab-pdf-link"
-                          data-case-details-link
-                          href="https://mahdinajafi.net/en#en-case-3-details-panel"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Full Description
-                        </a>
+                      <div class="case-tablist" data-tablist hidden aria-label="Case study details">
+                        <button class="case-tab" type="button" data-tab="summary" id="en-case-3-summary-tab">Summary</button>
+                        <button class="case-tab" type="button" data-tab="details" id="en-case-3-details-tab">Full Description</button>
+                        <a class="case-tab case-tab-pdf-link" data-case-details-link href="https://mahdinajafi.net/en#en-case-3-details-panel" target="_blank" rel="noopener noreferrer">Full Description</a>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="summary"
-                        id="en-case-3-summary-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Summary:
-                        </p>
-                        <p class="content-paragraph">
-                          In systems with complex Business Logic and
-                          insufficient documentation, I first elicited the
-                          Business Workflow through discussions with experts. I
-                          then reviewed the code and process execution paths to
-                          gain a more accurate understanding of the system’s
-                          structure and actual behavior, so new features could
-                          be developed without disrupting existing
-                          functionality.
-                        </p>
+                      <div class="case-panel" data-panel="summary" id="en-case-3-summary-panel">
+                        <p class="case-label case-panel-fallback-label">Summary:</p>
+                        <p class="content-paragraph">To handle high request volumes and extensive reporting across schools, districts, provinces, and headquarters, I used SQL Server Transactional Replication and a Replica Database to run reports outside the primary database. Background Jobs also separated asynchronous processes from the user-request cycle.</p>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="details"
-                        id="en-case-3-details-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Full Description:
-                        </p>
-                        <p class="content-paragraph">
-                          In some of the systems I worked on, both the code
-                          structure and Business Logic were highly complex, and
-                          there was no reliable documentation for understanding
-                          the processes.
-                        </p>
-                        <p class="content-paragraph">
-                          To understand these systems, I first formed an initial
-                          picture of the Business Workflow and how the work was
-                          done through meetings and discussions with business
-                          experts. I then traced process execution paths and the
-                          connections between system components by reviewing the
-                          existing code. Finally, I compared these two
-                          perspectives to gain a more accurate understanding of
-                          the system’s actual behavior and develop new features
-                          without disrupting earlier processes.
-                        </p>
+                      <div class="case-panel" data-panel="details" id="en-case-3-details-panel">
+                        <p class="case-label case-panel-fallback-label">Full Description:</p>
+                        <p class="content-paragraph">In this system, request volumes increased sharply during certain periods of the day. Continuous reporting at school, district, provincial, and headquarters levels also placed significant pressure on the system, particularly the primary database.</p><p class="content-paragraph">To address this, I used SQL Server Transactional Replication to provide a Replica Database for reporting. Heavy reports therefore ran on the replica instead of the primary database. Background Jobs were also used to move processes that did not need to run directly within a user request out of the main request path.</p>
                       </div>
                     </div>
                   </section>
-
                   <section class="case-study">
-                    <h4 class="case-title">
-                      4. Developing a Secure Environment for National
-                      Examination Question Distribution
-                    </h4>
+                    <h4 class="case-title">4. Analyzing and Developing Legacy Systems Without a Clear Structure</h4>
                     <div class="case-tabs" data-case-tabs>
-                      <div
-                        class="case-tablist"
-                        data-tablist
-                        hidden
-                        aria-label="Case study details"
-                      >
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="summary"
-                          id="en-case-4-summary-tab"
-                        >
-                          Summary
-                        </button>
-                        <button
-                          class="case-tab"
-                          type="button"
-                          data-tab="details"
-                          id="en-case-4-details-tab"
-                        >
-                          Full Description
-                        </button>
-                        <a
-                          class="case-tab case-tab-pdf-link"
-                          data-case-details-link
-                          href="https://mahdinajafi.net/en#en-case-4-details-panel"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Full Description
-                        </a>
+                      <div class="case-tablist" data-tablist hidden aria-label="Case study details">
+                        <button class="case-tab" type="button" data-tab="summary" id="en-case-4-summary-tab">Summary</button>
+                        <button class="case-tab" type="button" data-tab="details" id="en-case-4-details-tab">Full Description</button>
+                        <a class="case-tab case-tab-pdf-link" data-case-details-link href="https://mahdinajafi.net/en#en-case-4-details-panel" target="_blank" rel="noopener noreferrer">Full Description</a>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="summary"
-                        id="en-case-4-summary-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Summary:
-                        </p>
-                        <p class="content-paragraph">
-                          Implementing a Secure and Isolated Environment for
-                          storing and distributing final examination questions,
-                          including File Encryption, Access Control, and control
-                          of Network Communications at the operating-system
-                          level. Compatibility with different and older Windows
-                          versions was also a key development consideration.
-                        </p>
+                      <div class="case-panel" data-panel="summary" id="en-case-4-summary-panel">
+                        <p class="case-label case-panel-fallback-label">Summary:</p>
+                        <p class="content-paragraph">In systems with complex Business Logic and insufficient documentation, I first elicited the Business Workflow through discussions with business experts. I then examined the code and process execution paths to understand the system’s actual structure and behavior, enabling new features to be developed without disrupting existing functionality.</p>
                       </div>
-                      <div
-                        class="case-panel"
-                        data-panel="details"
-                        id="en-case-4-details-panel"
-                      >
-                        <p class="case-label case-panel-fallback-label">
-                          Full Description:
-                        </p>
-                        <p class="content-paragraph">
-                          In developing the Windows software for designing and
-                          distributing the country’s final examination
-                          questions, one of the main challenges was creating a
-                          Secure and Isolated Environment for storing and
-                          working with sensitive examination information.
-                        </p>
-                        <p class="content-paragraph">
-                          In this software, all files were encrypted and Access
-                          Control was implemented to restrict access to
-                          information. In addition, Network Communications were
-                          controlled at the operating-system and computer levels
-                          so that the software’s runtime environment was
-                          restricted in terms of access and information
-                          exchange.
-                        </p>
-                        <p class="content-paragraph">
-                          Another technical consideration for this project was
-                          compatibility with older systems and different Windows
-                          versions. Therefore, in implementing different parts
-                          of the software, I had to use capabilities and methods
-                          that did not depend heavily on features from newer
-                          operating-system versions and would also run correctly
-                          in older environments.
-                        </p>
+                      <div class="case-panel" data-panel="details" id="en-case-4-details-panel">
+                        <p class="case-label case-panel-fallback-label">Full Description:</p>
+                        <p class="content-paragraph">In some of the systems I worked on, both the code structure and Business Logic were highly complex, and there was no reliable documentation explaining the processes.</p><p class="content-paragraph">To understand these systems, I first built an initial picture of the Business Workflow through meetings and discussions with business experts. I then examined the existing code to trace process execution paths and the relationships between system components. Finally, I compared these two perspectives to understand the system’s actual behavior more accurately and develop new features without disrupting existing processes.</p>
+                      </div>
+                    </div>
+                  </section>
+                  <section class="case-study">
+                    <h4 class="case-title">5. Developing the Quarantine Software and Implementing an Isolated, Encrypted Environment</h4>
+                    <div class="case-tabs" data-case-tabs>
+                      <div class="case-tablist" data-tablist hidden aria-label="Case study details">
+                        <button class="case-tab" type="button" data-tab="summary" id="en-case-5-summary-tab">Summary</button>
+                        <button class="case-tab" type="button" data-tab="details" id="en-case-5-details-tab">Full Description</button>
+                        <a class="case-tab case-tab-pdf-link" data-case-details-link href="https://mahdinajafi.net/en#en-case-5-details-panel" target="_blank" rel="noopener noreferrer">Full Description</a>
+                      </div>
+                      <div class="case-panel" data-panel="summary" id="en-case-5-summary-panel">
+                        <p class="case-label case-panel-fallback-label">Summary:</p>
+                        <p class="content-paragraph">Implemented a Secure and Isolated Environment for storing and distributing final examination questions. This included File Encryption, Access Control, and control of Network Communications at the operating-system level. Compatibility with different and older Windows versions was also a key development consideration.</p>
+                      </div>
+                      <div class="case-panel" data-panel="details" id="en-case-5-details-panel">
+                        <p class="case-label case-panel-fallback-label">Full Description:</p>
+                        <p class="content-paragraph">While developing the Windows software used to prepare and distribute the country’s final examination questions, one of the main challenges was creating a Secure and Isolated Environment for storing and handling sensitive examination information.</p><p class="content-paragraph">All files in the software were encrypted, and Access Control was implemented to restrict access to information. Network Communications were also controlled at the operating-system and computer levels to limit the runtime environment’s access and information exchange.</p><p class="content-paragraph">Another technical consideration was compatibility with older systems and different Windows versions. Therefore, I used capabilities and methods that did not heavily depend on features available only in newer operating-system versions, ensuring that the software could also run correctly in older environments.</p>
                       </div>
                     </div>
                   </section>
