@@ -1294,32 +1294,44 @@ html[lang="fa"] .portrait-frame img {
   line-height: 1.65;
 }
 
-.case-study-heading {
+.case-study-heading,
+.experience-tabs-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px 14px;
+}
+
+.case-study-heading {
   margin-bottom: 8px;
 }
 
-.case-study-heading .case-title {
+.experience-tabs-heading {
+  margin-bottom: 0;
+}
+
+.case-study-heading .case-title,
+.experience-tabs-heading .entry-title {
   flex: 1 1 250px;
   min-width: 0;
   margin: 0;
 }
 
-.case-study-heading .case-tablist {
+.case-study-heading .case-tablist,
+.experience-tabs-heading .case-tablist {
   flex: 0 0 auto;
   margin: 0;
 }
 
 @media (max-width: 520px) {
-  .case-study-heading {
+  .case-study-heading,
+  .experience-tabs-heading {
     align-items: flex-start;
   }
 
-  .case-study-heading .case-title {
+  .case-study-heading .case-title,
+  .experience-tabs-heading .entry-title {
     flex-basis: 100%;
   }
 }
@@ -1922,6 +1934,25 @@ html[lang="fa"] .sidebar .education-status em {
   }
 
   body.short-resume-print .case-study-heading .case-tablist {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
+  body.short-resume-print .experience-tabs-heading {
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin-bottom: 0;
+  }
+
+  body.short-resume-print .experience-tabs-heading .entry-title {
+    flex: 1 1 auto;
+    margin: 0;
+    font-size: 9px;
+    line-height: 1.35;
+  }
+
+  body.short-resume-print .experience-tabs-heading .case-tablist {
     flex: 0 0 auto;
     margin: 0;
   }

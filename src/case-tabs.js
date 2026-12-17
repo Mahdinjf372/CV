@@ -3,8 +3,18 @@
 
   tabsets.forEach((tabset) => {
     const caseStudy = tabset.closest(".case-study");
-    const existingHeading = caseStudy?.querySelector(
-      ":scope > .case-study-heading"
+    const entryCard = caseStudy
+      ? null
+      : tabset.closest(".experience-card, .project-card");
+    const headingContainer = caseStudy ?? entryCard;
+    const headingClass = caseStudy
+      ? "case-study-heading"
+      : "experience-tabs-heading";
+    const titleSelector = caseStudy
+      ? ":scope > .case-title"
+      : ":scope > .entry-title";
+    const existingHeading = headingContainer?.querySelector(
+      `:scope > .${headingClass}`
     );
     const tablist =
       tabset.querySelector("[data-tablist]") ??
@@ -28,13 +38,15 @@
     const orderedPanels = tabs.map((tab) => panelsByName.get(tab.dataset.tab));
     if (new Set(orderedPanels).size !== tabs.length) return;
 
-    if (caseStudy) {
-      let heading = caseStudy.querySelector(":scope > .case-study-heading");
+    if (headingContainer) {
+      let heading = headingContainer.querySelector(
+        `:scope > .${headingClass}`
+      );
       if (!heading) {
-        const title = caseStudy.querySelector(":scope > .case-title");
+        const title = headingContainer.querySelector(titleSelector);
         if (title) {
           heading = document.createElement("div");
-          heading.className = "case-study-heading";
+          heading.className = headingClass;
           title.before(heading);
           heading.append(title);
         }
