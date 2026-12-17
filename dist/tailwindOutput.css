@@ -1495,7 +1495,7 @@ html[lang="fa"] .skill-cloud span {
   @page {
     size: A4;
 
-    margin: 11mm;
+    margin: 0;
   }
 
   html {
@@ -1503,8 +1503,8 @@ html[lang="fa"] .skill-cloud span {
   }
 
   body {
-    background: #fff;
-    font-size: 10px;
+    /* background: #fff; */
+    /* font-size: 10px; */
   }
 
   .resume-page {
@@ -1532,7 +1532,7 @@ html[lang="fa"] .skill-cloud span {
   }
 
   .hero::after {
-    display: none;
+    /* display: none; */
   }
 
   .hero-toolbar {
@@ -1574,8 +1574,8 @@ html[lang="fa"] .skill-cloud span {
   }
 
   .portrait-frame {
-    width: 112px;
-    margin-bottom: 17px;
+    /* width: 112px;
+    margin-bottom: 17px; */
   }
 
   .side-section {
@@ -2346,8 +2346,9 @@ body.short-resume-print .sidebar {
 }
 
 body.short-resume-print .portrait-frame {
-  width: 76px;
-  margin-bottom: 9px;
+  width: 110px;
+  margin-bottom: 22px;
+  border-width: 3px;
 }
 
 body.short-resume-print .side-section {
@@ -2369,7 +2370,7 @@ body.short-resume-print
     .sidebar
     .skills-section
     .skill-category:nth-of-type(n + 4) {
-  display: none !important;
+  /* display: none !important; */
 }
 
 body.short-resume-print .sidebar .skills-section .skill-category {
@@ -2450,6 +2451,12 @@ body.short-resume-print .entry-meta {
 
 body.short-resume-print .content-paragraph {
   font-size: 7px;
+  line-height: 1.4;
+}
+
+body.short-resume-print .content-list,
+  body.short-resume-print .projects-section .content-list {
+  font-size: 8px;
   line-height: 1.4;
 }
 
@@ -2585,6 +2592,14 @@ body.short-resume-print .case-tabs .case-panel[data-panel="details"],
 body.short-resume-print .resume-section + .resume-section {
   margin-top: 8px;
   padding-top: 6px;
+}
+
+body.short-resume-print .resume-section.projects-section {
+  margin-top: 160px;
+}
+
+body[lang="fa"].short-resume-print .resume-section.projects-section {
+  margin-top: 120px;
 }
 
 /* } */
