@@ -1708,6 +1708,14 @@ html[lang="fa"] .sidebar .education-status em {
   }
 }
 
+.full-version-link {
+  display: none;
+}
+
+body.short-resume-print .full-version-link {
+  display: inline-flex;
+}
+
 .print-button-short {
   border-color: #cde7df;
   background: #eef8f5;
