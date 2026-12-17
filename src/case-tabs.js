@@ -45,9 +45,34 @@
       if (moveFocus) tabs[selectedIndex].focus();
     };
 
+    const detailsPanel = panelsByName.get("details");
+    const pdfDetailsLink = tablist.querySelector("[data-case-details-link]");
+    if (pdfDetailsLink && detailsPanel?.id) {
+      const resumeUrl = new URL(window.location.href);
+      resumeUrl.hash = detailsPanel.id;
+      pdfDetailsLink.href = resumeUrl.href;
+    }
+
+    const requestedPanelId = (() => {
+      try {
+        return decodeURIComponent(window.location.hash.slice(1));
+      } catch {
+        return window.location.hash.slice(1);
+      }
+    })();
+    const requestedPanelIndex = orderedPanels.findIndex(
+      (panel) => panel.id === requestedPanelId
+    );
+
     tabset.classList.add("is-enhanced");
-    activateTab(0);
+    activateTab(requestedPanelIndex >= 0 ? requestedPanelIndex : 0);
     tablist.hidden = false;
+
+    if (requestedPanelIndex >= 0) {
+      window.requestAnimationFrame(() => {
+        orderedPanels[requestedPanelIndex].scrollIntoView({ block: "start" });
+      });
+    }
 
     tabs.forEach((tab, index) => {
       tab.addEventListener("click", () => activateTab(index));
@@ -71,5 +96,44 @@
         activateTab(nextIndex, true);
       });
     });
+  });
+
+  const printShortResume = () => {
+    document.body.classList.add("short-resume-print");
+
+    let printMedia;
+    let cleanedUp = false;
+    const cleanup = () => {
+      if (cleanedUp) return;
+      cleanedUp = true;
+      document.body.classList.remove("short-resume-print");
+      window.removeEventListener("afterprint", cleanup);
+
+      if (printMedia?.removeEventListener) {
+        printMedia.removeEventListener("change", handlePrintMediaChange);
+      } else if (printMedia?.removeListener) {
+        printMedia.removeListener(handlePrintMediaChange);
+      }
+    };
+    const handlePrintMediaChange = (event) => {
+      if (!event.matches) cleanup();
+    };
+
+    window.addEventListener("afterprint", cleanup, { once: true });
+    if (window.matchMedia) {
+      printMedia = window.matchMedia("print");
+      if (printMedia.addEventListener) {
+        printMedia.addEventListener("change", handlePrintMediaChange);
+      } else if (printMedia.addListener) {
+        printMedia.addListener(handlePrintMediaChange);
+      }
+    }
+
+    window.print();
+    window.setTimeout(cleanup, 120000);
+  };
+
+  document.querySelectorAll("[data-short-print]").forEach((button) => {
+    button.addEventListener("click", printShortResume);
   });
 })();
