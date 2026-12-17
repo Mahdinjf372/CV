@@ -2,7 +2,13 @@
   const tabsets = document.querySelectorAll("[data-case-tabs]");
 
   tabsets.forEach((tabset) => {
-    const tablist = tabset.querySelector("[data-tablist]");
+    const caseStudy = tabset.closest(".case-study");
+    const existingHeading = caseStudy?.querySelector(
+      ":scope > .case-study-heading"
+    );
+    const tablist =
+      tabset.querySelector("[data-tablist]") ??
+      existingHeading?.querySelector("[data-tablist]");
     if (!tablist) return;
 
     const tabs = Array.from(tablist.querySelectorAll("[data-tab]"));
@@ -21,6 +27,21 @@
 
     const orderedPanels = tabs.map((tab) => panelsByName.get(tab.dataset.tab));
     if (new Set(orderedPanels).size !== tabs.length) return;
+
+    if (caseStudy) {
+      let heading = caseStudy.querySelector(":scope > .case-study-heading");
+      if (!heading) {
+        const title = caseStudy.querySelector(":scope > .case-title");
+        if (title) {
+          heading = document.createElement("div");
+          heading.className = "case-study-heading";
+          title.before(heading);
+          heading.append(title);
+        }
+      }
+
+      if (heading) heading.append(tablist);
+    }
 
     tablist.setAttribute("role", "tablist");
     tablist.setAttribute("aria-orientation", "horizontal");
