@@ -78,6 +78,14 @@
       if (moveFocus) tabs[selectedIndex].focus();
     };
 
+    const detailsPanel = panelsByName.get("details");
+    const pdfDetailsLink = tablist.querySelector("[data-case-details-link]");
+    if (pdfDetailsLink && detailsPanel?.id) {
+      const resumeUrl = new URL(window.location.href);
+      resumeUrl.hash = detailsPanel.id;
+      pdfDetailsLink.href = resumeUrl.href;
+    }
+
     const requestedPanelId = (() => {
       try {
         return decodeURIComponent(window.location.hash.slice(1));
