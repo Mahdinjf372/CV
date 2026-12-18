@@ -1500,7 +1500,7 @@ html[lang="fa"] .skill-cloud span {
   @page {
     size: A4;
 
-    margin: 0;
+    margin: 8px 0;
   }
 
   html {
@@ -2091,12 +2091,26 @@ html[lang="fa"] .sidebar .skills-section .skill-category h3 {
     font-size: 7px;
   }
 
+  .language-switch {
+    border-radius: 6px;
+  }
+
   .language-switch :not(.for-pdf){
     display: none;
   }
 
   .language-switch .for-pdf{
     display: block;
+    min-width: 28px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 9px;
+  }
+
+  .print-button{
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-size: 9px;
   }
 }
 
