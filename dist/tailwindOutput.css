@@ -735,16 +735,21 @@ html[dir="rtl"] .hero::after {
   color: #fff;
 }
 
+.language-switch .for-pdf{
+  display: none;
+}
+
 .print-button {
   justify-content: center;
   gap: 7px;
-  padding: 8px 11px;
+  padding: 4.5px 11px;
   border: 1px solid #dce4ea;
   border-radius: 9px;
   background: #fff;
   color: #405064;
   cursor: pointer;
   font-size: 11px;
+  text-decoration: none;
   font-weight: 650;
   transition: border-color 150ms ease, color 150ms ease, transform 150ms ease;
 }
@@ -1543,7 +1548,7 @@ html[lang="fa"] .skill-cloud span {
     font-size: 8px;
   }
 
-  .page-actions,
+  .page-actions button,
   .skip-link {
     display: none;
   }
@@ -2085,6 +2090,14 @@ html[lang="fa"] .sidebar .skills-section .skill-category h3 {
   .sidebar .skills-section .content-list {
     font-size: 7px;
   }
+
+  .language-switch :not(.for-pdf){
+    display: none;
+  }
+
+  .language-switch .for-pdf{
+    display: block;
+  }
 }
 
 /* Accessible summary / full-description tabs for the technical case studies. */
@@ -2263,6 +2276,14 @@ html[lang="fa"] .sidebar .education-status em {
   }
 }
 
+.full-version-link {
+  display: none;
+}
+
+body.short-resume-print .full-version-link {
+  display: inline-flex;
+}
+
 .print-button-short {
   border-color: #cde7df;
   background: #eef8f5;
@@ -2364,13 +2385,6 @@ body.short-resume-print .contact-section {
 body.short-resume-print .side-section h2 {
   margin-bottom: 5px;
   font-size: 8px;
-}
-
-body.short-resume-print
-    .sidebar
-    .skills-section
-    .skill-category:nth-of-type(n + 4) {
-  /* display: none !important; */
 }
 
 body.short-resume-print .sidebar .skills-section .skill-category {
