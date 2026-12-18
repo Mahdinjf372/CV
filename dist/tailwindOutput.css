@@ -745,6 +745,7 @@ html[dir="rtl"] .hero::after {
   color: #405064;
   cursor: pointer;
   font-size: 11px;
+  text-decoration: none;
   font-weight: 650;
   transition: border-color 150ms ease, color 150ms ease, transform 150ms ease;
 }
@@ -2151,7 +2152,19 @@ html[lang="fa"] .sidebar .skills-section .skill-category h3 {
 
 @media print {
   .case-tablist {
+    display: flex !important;
+  }
+
+  .case-tablist .case-tab[data-tab] {
     display: none !important;
+  }
+
+  .case-tablist .case-tab-pdf-link {
+    display: inline-flex !important;
+    border: 1px solid #e0e9eb;
+    background: #f4f8f9;
+    color: #526273;
+    text-decoration: none;
   }
 
   .case-tabs .case-panel[hidden] {
@@ -2261,6 +2274,14 @@ html[lang="fa"] .sidebar .education-status em {
   html[lang="fa"] .sidebar .language-list li {
     line-height: 1.6;
   }
+}
+
+.full-version-link {
+  display: none;
+}
+
+body.short-resume-print .full-version-link {
+  display: inline-flex;
 }
 
 .print-button-short {

@@ -1598,7 +1598,19 @@ html[lang="fa"] .sidebar .skills-section .skill-category h3 {
 
 @media print {
   .case-tablist {
+    display: flex !important;
+  }
+
+  .case-tablist .case-tab[data-tab] {
     display: none !important;
+  }
+
+  .case-tablist .case-tab-pdf-link {
+    display: inline-flex !important;
+    border: 1px solid #e0e9eb;
+    background: #f4f8f9;
+    color: #526273;
+    text-decoration: none;
   }
 
   .case-tabs .case-panel[hidden] {
